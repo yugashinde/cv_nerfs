@@ -1,2 +1,5 @@
-# cv_nerfs
-cv hw5 
+
+# describing what you did 
+# challenges you faced
+# choices you made
+# AI usage 
