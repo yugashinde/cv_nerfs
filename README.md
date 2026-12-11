@@ -37,7 +37,6 @@ sample between the near and far thresholds.
 ray is divided into multiple intervals, and we randomly select a point from each interval during training.
 we use 64 samples per ray.
 
-
 4 compute_compositing_weights
 calculate the compositing weights.
 weights determine how much each sampled point contributes to the final pixel color.
@@ -51,10 +50,13 @@ putting it all together and analyzing the project!
  get rays 
 - in understanding torch.meshgrid adn torch.stack etc
 - mainly how to make 2D points into 3D was hard to understand
+
 sample_points_from_rays
+
 - hard to understand conceptually
 - in coding I followed the equation given
 
+GPU issues : were a consant issue but I was able to finish this projects by taking breaks between all the coding and testing 
 
 # AI usage 
 
